@@ -169,7 +169,7 @@ div.ellipsis {
   background-color: #663399; 
   width: 0.663%;
 " class="progress-item"></span><span style="
-  background-color: #000; 
+  background-color: #3d6ac9; 
   width: 0.515%;
 " class="progress-item"></span><span style="
   background-color: #ff3e00; 
@@ -178,7 +178,7 @@ div.ellipsis {
   background-color: #a52a22; 
   width: 0.270%;
 " class="progress-item"></span><span style="
-  background-color: #6e4a7e; 
+  background-color: #8847B9; 
   width: 0.228%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
@@ -424,7 +424,7 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
-      style="fill: #000;" 
+      style="fill: #3d6ac9;" 
       viewBox="0 0 16 16" 
       version="1.1" 
       width="16" 
@@ -472,7 +472,7 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
-      style="fill: #6e4a7e;" 
+      style="fill: #8847B9;" 
       viewBox="0 0 16 16" 
       version="1.1" 
       width="16" 
